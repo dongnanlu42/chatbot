@@ -1,0 +1,22 @@
+# Secrets & credentials (NEVER commit)
+.env
+keys/
+*.key
+*.pem
+
+# Runtime data & local state
+data/
+runtime_settings.json
+*.db
+*.db-wal
+*.db-shm
+*.tmp
+*.log
+
+# Python virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

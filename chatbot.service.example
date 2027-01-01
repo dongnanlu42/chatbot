@@ -1,0 +1,19 @@
+[Unit]
+Description=Discord Vertex AI Express Mode Chatbot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=chatbot
+Group=chatbot
+WorkingDirectory=/opt/chatbot
+EnvironmentFile=/opt/chatbot/.env
+ExecStart=/opt/chatbot/.venv/bin/python /opt/chatbot/bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
